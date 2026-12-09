@@ -543,6 +543,12 @@ def main():
     gen_score(winner_stat)
     gen_sitemap(active, res_act)
 
+    # 계약이 끝난 과거 단지의 청약 결과 페이지 (경쟁률·가점)
+    import sys
+    sys.modules.setdefault("generate_pages", sys.modules[__name__])
+    import add_result_pages
+    add_result_pages.run(apt, apt_type, load_json("competition.json"), load_json("score.json"))
+
     print("\n" + "=" * 55)
     print("완료")
     print("=" * 55)

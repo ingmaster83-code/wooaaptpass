@@ -1,0 +1,8 @@
+﻿{% extends "base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block description %}{{ description }}{% endblock %}
+{% block og_title %}{{ title }}{% endblock %}
+{% block og_desc %}{{ description }}{% endblock %}
+{% block canonical %}{{ canonical }}{% endblock %}
+{% block extra_head %}{{ jsonld|safe }}{% endblock %}
+{% block content %}{{ content|safe }}{% endblock %}

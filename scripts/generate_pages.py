@@ -547,7 +547,12 @@ def main():
     import sys
     sys.modules.setdefault("generate_pages", sys.modules[__name__])
     import add_result_pages
-    add_result_pages.run(apt, apt_type, load_json("competition.json"), load_json("score.json"))
+    competition = load_json("competition.json")
+    add_result_pages.run(apt, apt_type, competition, load_json("score.json"))
+
+    # 무순위 단지 이력 · 건설사 · 시군구 · 월별 모집공고
+    import add_hub_pages
+    add_hub_pages.run(apt, residual, apt_type, competition)
 
     print("\n" + "=" * 55)
     print("완료")

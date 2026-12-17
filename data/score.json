@@ -1,6 +1,94 @@
 [
   {
     "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "059.9390A",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "059.9390A",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "059.8977B",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "059.8977B",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "071.8211B",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "071.8211B",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "084.7577A",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
+    "HOUSE_MANAGE_NO": "2026000612",
+    "HOUSE_TY": "084.7577A",
+    "LWET_SCORE": "-",
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000612",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "-",
     "HOUSE_MANAGE_NO": "2026000598",
     "HOUSE_TY": "084.9076A",
     "LWET_SCORE": "-",
@@ -1263,6 +1351,72 @@
     "RESIDE_SECD": "02",
     "RESIDE_SENM": "기타지역",
     "TOP_SCORE": "-"
+  },
+  {
+    "AVRG_SCORE": "47.06",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.9442A",
+    "LWET_SCORE": "41",
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "58"
+  },
+  {
+    "AVRG_SCORE": "46.4",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.9442A",
+    "LWET_SCORE": "40",
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "56"
+  },
+  {
+    "AVRG_SCORE": "40.04",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.0000B",
+    "LWET_SCORE": "34",
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "58"
+  },
+  {
+    "AVRG_SCORE": "42.22",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.0000B",
+    "LWET_SCORE": "34",
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "58"
+  },
+  {
+    "AVRG_SCORE": "41.37",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.9652C",
+    "LWET_SCORE": "37",
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "TOP_SCORE": "60"
+  },
+  {
+    "AVRG_SCORE": "39.31",
+    "HOUSE_MANAGE_NO": "2026000573",
+    "HOUSE_TY": "084.9652C",
+    "LWET_SCORE": "35",
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000573",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "TOP_SCORE": "52"
   },
   {
     "AVRG_SCORE": "46.34",

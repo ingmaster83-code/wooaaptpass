@@ -541,6 +541,216 @@
   },
   {
     "AVRG_SCORE": null,
+    "CMPET_RATE": "(△228)",
+    "HOUSE_MANAGE_NO": "2026000642",
+    "HOUSE_TY": "049.9922 ",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000642",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 229,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△214)",
+    "HOUSE_MANAGE_NO": "2026000642",
+    "HOUSE_TY": "049.9922 ",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000642",
+    "REQ_CNT": "14",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 229,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "19.89",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9773A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "1810",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 91,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9773A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "200",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 91,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "22.81",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9077B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "2692",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 118,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9077B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "240",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 118,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "54.98",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9584C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "3244",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 59,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "084.9584C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "244",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 59,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "23.00",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "093.6377T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "46",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 2,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "093.6377T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 2,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "61.00",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "098.0993T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "05",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "122",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 2,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "098.0993T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "05",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "14",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 2,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "71.00",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "098.0804T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "06",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "71",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 1,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "-",
+    "HOUSE_MANAGE_NO": "2026000641",
+    "HOUSE_TY": "098.0804T",
+    "LWET_SCORE": null,
+    "MODEL_NO": "06",
+    "PBLANC_NO": "2026000641",
+    "REQ_CNT": "5",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 1,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
     "CMPET_RATE": "(△124)",
     "HOUSE_MANAGE_NO": "2026000640",
     "HOUSE_TY": "084.9700A",
@@ -990,11 +1200,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△37)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "045.9917 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "1",
@@ -1002,7 +1212,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 38,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1020,11 +1230,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△35)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "045.9917 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "2",
@@ -1032,7 +1242,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 38,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1050,11 +1260,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△64)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "059.9620 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "11",
@@ -1062,7 +1272,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 75,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1080,11 +1290,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△58)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "059.9620 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "4",
@@ -1092,7 +1302,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 75,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1110,11 +1320,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△61)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "075.9907 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "4",
@@ -1122,7 +1332,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 65,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1140,11 +1350,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△59)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "075.9907 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "1",
@@ -1152,7 +1362,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 65,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1170,11 +1380,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△131)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "084.9530A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "28",
@@ -1182,7 +1392,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 159,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1200,11 +1410,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△122)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "084.9530A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "6",
@@ -1212,7 +1422,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 159,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1230,11 +1440,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△41)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "084.9935B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "2",
@@ -1242,7 +1452,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 43,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1260,11 +1470,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△39)",
     "HOUSE_MANAGE_NO": "2026000634",
     "HOUSE_TY": "084.9935B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000634",
     "REQ_CNT": "2",
@@ -1272,7 +1482,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 43,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1290,11 +1500,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△143)",
     "HOUSE_MANAGE_NO": "2026000629",
     "HOUSE_TY": "084.3514A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000629",
     "REQ_CNT": "5",
@@ -1302,7 +1512,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 148,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1320,11 +1530,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△142)",
     "HOUSE_MANAGE_NO": "2026000629",
     "HOUSE_TY": "084.3514A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000629",
     "REQ_CNT": "0",
@@ -1332,7 +1542,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 148,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1408,6 +1618,21 @@
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 74,
     "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": -1,
+    "CMPET_RATE": "(△146)",
+    "HOUSE_MANAGE_NO": "2026000629",
+    "HOUSE_TY": "084.5560C",
+    "LWET_SCORE": -1,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000629",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 148,
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1417,21 +1642,6 @@
     "LWET_SCORE": null,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000629",
-    "REQ_CNT": "2",
-    "RESIDE_SECD": "01",
-    "RESIDE_SENM": "해당지역",
-    "SUBSCRPT_RANK_CODE": 1,
-    "SUPLY_HSHLDCO": 148,
-    "TOP_SCORE": null
-  },
-  {
-    "AVRG_SCORE": null,
-    "CMPET_RATE": "(△146)",
-    "HOUSE_MANAGE_NO": "2026000629",
-    "HOUSE_TY": "084.5560C",
-    "LWET_SCORE": null,
-    "MODEL_NO": "03",
-    "PBLANC_NO": "2026000629",
     "REQ_CNT": "0",
     "RESIDE_SECD": "02",
     "RESIDE_SENM": "기타지역",
@@ -1440,11 +1650,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△144)",
     "HOUSE_MANAGE_NO": "2026000629",
     "HOUSE_TY": "084.5560C",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000629",
     "REQ_CNT": "2",
@@ -1452,7 +1662,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 148,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1470,11 +1680,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△65)",
     "HOUSE_MANAGE_NO": "2026000629",
     "HOUSE_TY": "084.2762D",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000629",
     "REQ_CNT": "1",
@@ -1482,7 +1692,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 66,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1500,11 +1710,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△65)",
     "HOUSE_MANAGE_NO": "2026000629",
     "HOUSE_TY": "084.2762D",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000629",
     "REQ_CNT": "0",
@@ -1512,7 +1722,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 66,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1531,10 +1741,160 @@
   },
   {
     "AVRG_SCORE": null,
+    "CMPET_RATE": "(△79)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.7256A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 160,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△158)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.7256A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 160,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△57)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.9468B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 118,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△116)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.9468B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 118,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△28)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.7448C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 60,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△57)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.7448C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 60,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△10)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.8561D",
+    "LWET_SCORE": null,
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 19,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△19)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "084.8561D",
+    "LWET_SCORE": null,
+    "MODEL_NO": "04",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 19,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△40)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "107.9914A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "05",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 80,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△79)",
+    "HOUSE_MANAGE_NO": "2026000628",
+    "HOUSE_TY": "107.9914A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "05",
+    "PBLANC_NO": "2026000628",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 80,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△43)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "047.9837 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "1",
@@ -1542,7 +1902,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 44,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1560,11 +1920,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△42)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "047.9837 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "0",
@@ -1572,7 +1932,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 44,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1590,11 +1950,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△30)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "059.9899A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "3",
@@ -1602,7 +1962,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 33,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1620,11 +1980,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△24)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "059.9899A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "6",
@@ -1632,7 +1992,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 33,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1650,11 +2010,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△77)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "059.9716B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "3",
@@ -1662,7 +2022,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 80,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1680,11 +2040,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△75)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "059.9716B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "2",
@@ -1692,7 +2052,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 80,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1710,11 +2070,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△15)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9804A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "3",
@@ -1722,7 +2082,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 18,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1740,11 +2100,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△11)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9804A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "3",
@@ -1752,7 +2112,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 18,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1770,11 +2130,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△28)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9732B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "4",
@@ -1782,7 +2142,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 32,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1800,11 +2160,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△24)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9732B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "2",
@@ -1812,7 +2172,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 32,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1830,11 +2190,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△41)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9761C",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "06",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "1",
@@ -1842,7 +2202,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 42,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1860,11 +2220,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△38)",
     "HOUSE_MANAGE_NO": "2026000624",
     "HOUSE_TY": "084.9761C",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "06",
     "PBLANC_NO": "2026000624",
     "REQ_CNT": "3",
@@ -1872,7 +2232,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 42,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -1887,6 +2247,156 @@
     "RESIDE_SENM": "기타지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 42,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△147)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.7671A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "25",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 172,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△140)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.7671A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "7",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 172,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△42)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.4602B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "15",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 57,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△39)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.4602B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "3",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 57,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△29)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.2492C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "4",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 33,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△29)",
+    "HOUSE_MANAGE_NO": "2026000623",
+    "HOUSE_TY": "084.2492C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000623",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 33,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△43)",
+    "HOUSE_MANAGE_NO": "2026000620",
+    "HOUSE_TY": "059.8566A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000620",
+    "REQ_CNT": "19",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 62,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△42)",
+    "HOUSE_MANAGE_NO": "2026000620",
+    "HOUSE_TY": "059.8566A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000620",
+    "REQ_CNT": "1",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 62,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△155)",
+    "HOUSE_MANAGE_NO": "2026000620",
+    "HOUSE_TY": "059.9787B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000620",
+    "REQ_CNT": "4",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 159,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△155)",
+    "HOUSE_MANAGE_NO": "2026000620",
+    "HOUSE_TY": "059.9787B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000620",
+    "REQ_CNT": "0",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 159,
     "TOP_SCORE": null
   },
   {
@@ -2367,6 +2877,96 @@
     "RESIDE_SENM": "기타지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 5,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△213)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.4859A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "11",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 224,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△201)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.4859A",
+    "LWET_SCORE": null,
+    "MODEL_NO": "01",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "12",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 224,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△216)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.9966B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "7",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 223,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△213)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.9966B",
+    "LWET_SCORE": null,
+    "MODEL_NO": "02",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "3",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 223,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△161)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.8261C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "01",
+    "RESIDE_SENM": "해당지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 163,
+    "TOP_SCORE": null
+  },
+  {
+    "AVRG_SCORE": null,
+    "CMPET_RATE": "(△159)",
+    "HOUSE_MANAGE_NO": "2026000616",
+    "HOUSE_TY": "084.8261C",
+    "LWET_SCORE": null,
+    "MODEL_NO": "03",
+    "PBLANC_NO": "2026000616",
+    "REQ_CNT": "2",
+    "RESIDE_SECD": "02",
+    "RESIDE_SENM": "기타지역",
+    "SUBSCRPT_RANK_CODE": 1,
+    "SUPLY_HSHLDCO": 163,
     "TOP_SCORE": null
   },
   {
@@ -3030,11 +3630,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△6)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "059.8200 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "20",
@@ -3042,7 +3642,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 26,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3060,11 +3660,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "10.67",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "059.8200 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "32",
@@ -3072,7 +3672,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 26,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3090,11 +3690,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△5)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "073.8600 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "16",
@@ -3102,7 +3702,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 21,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3120,11 +3720,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "1.40",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "073.8600 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "7",
@@ -3132,7 +3732,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 21,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3150,11 +3750,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△81)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9400A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "54",
@@ -3162,7 +3762,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 135,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3180,11 +3780,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△61)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9400A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "19",
@@ -3192,7 +3792,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 135,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3210,11 +3810,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△3)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9200B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "33",
@@ -3222,7 +3822,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 36,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3240,11 +3840,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "7.00",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9200B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "14",
@@ -3252,7 +3852,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 36,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3270,11 +3870,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△20)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9600C",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "3",
@@ -3282,7 +3882,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 23,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -3300,11 +3900,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△15)",
     "HOUSE_MANAGE_NO": "2026000609",
     "HOUSE_TY": "084.9600C",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "05",
     "PBLANC_NO": "2026000609",
     "REQ_CNT": "5",
@@ -3312,7 +3912,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 23,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25620,11 +26220,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△12)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "059.7790 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "2",
@@ -25632,7 +26232,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 14,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25650,11 +26250,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△11)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "059.7790 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "01",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "0",
@@ -25662,7 +26262,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 14,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25680,11 +26280,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△75)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "074.9536 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "1",
@@ -25692,7 +26292,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 76,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25710,11 +26310,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△74)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "074.9536 ",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "02",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "0",
@@ -25722,7 +26322,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 76,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25740,11 +26340,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△70)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "084.6824A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "0",
@@ -25752,7 +26352,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 70,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25770,11 +26370,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△68)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "084.6824A",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "03",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "1",
@@ -25782,7 +26382,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 70,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25800,11 +26400,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△10)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "084.5556B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "2",
@@ -25812,7 +26412,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 1,
     "SUPLY_HSHLDCO": 12,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
@@ -25830,11 +26430,11 @@
     "TOP_SCORE": null
   },
   {
-    "AVRG_SCORE": null,
+    "AVRG_SCORE": -1,
     "CMPET_RATE": "(△10)",
     "HOUSE_MANAGE_NO": "2026000447",
     "HOUSE_TY": "084.5556B",
-    "LWET_SCORE": null,
+    "LWET_SCORE": -1,
     "MODEL_NO": "04",
     "PBLANC_NO": "2026000447",
     "REQ_CNT": "0",
@@ -25842,7 +26442,7 @@
     "RESIDE_SENM": "해당지역",
     "SUBSCRPT_RANK_CODE": 2,
     "SUPLY_HSHLDCO": 12,
-    "TOP_SCORE": null
+    "TOP_SCORE": -1
   },
   {
     "AVRG_SCORE": null,
